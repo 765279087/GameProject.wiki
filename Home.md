@@ -1,1 +1,1 @@
-Welcome to the GameProject wiki!
+在右侧选择文档查看
