@@ -13,3 +13,6 @@ useDialog 为int类型的变量，默认值为0，用于控制某个NPC将要说
 - 抬头显示框架（已完成）
 - Esc按键显示UI询问是否退出游戏
 - 游戏菜单中的退出按键
+
+# 4、开发进展视频展示
+https://streamja.com/wpGpL
