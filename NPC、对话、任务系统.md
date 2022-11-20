@@ -49,4 +49,4 @@ NPC蓝图类中，用于存储对话组的变量的文明规则：Dialog_1_0表�
 
 
 # 4、开发进展视频展示
-https://streamja.com/wpGpL
+https://streamja.com/XW1K4
