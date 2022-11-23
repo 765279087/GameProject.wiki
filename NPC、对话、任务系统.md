@@ -55,5 +55,5 @@ NPC蓝图类中，用于存储对话组的变量的规则：Dialog_1_0表示第�
 
 
 # 4、开发进展视频展示
-> （11月22日13：10更新）
-https://streamja.com/0OkNW
+> （11月23日14：46更新）
+https://streamja.com/4q5Al
